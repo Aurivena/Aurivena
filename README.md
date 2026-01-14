@@ -6,15 +6,3 @@
     <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
     <img src="https://img.shields.io/badge/GIT-E44C30?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
-
-## 🚀 Projects
-
-| Project | Role & Key Achievements |
-| :--- | :--- |
-| **Wakadoo** | **AI Integration & Real-time Backend**<br>• Реализовал генерацию шаблонов и визуального контента на базе **AI** (GigaChat, YandexArt).<br>• Внедрил синхронизацию состояний объектов в реальном времени через **WebSocket**.<br>• Разработал систему управления токенами (Billing/Quotas) для AI-запросов. |
-| **ProstoDelay** | **Core Backend Developer (Migration)**<br>• Осуществил миграцию монолита с **Java** на **Go** (повышение производительности).<br>• Спроектировал и внедрил API по стандарту **JSON-API**.<br>• Участвовал в полном жизненном цикле разработки (от старта до релиза). |
-
-## 📫 Contact Me
-<a href="mailto:aurivena.it@gmail.com">
-  <img src="https://img.shields.io/badge/Email-aurivena.it@gmail.com-24292e?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
-</a>
